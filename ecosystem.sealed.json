@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-construction-search-index",
+  "iv": "V6wseRNutyMHPHc8",
+  "authTag": "7uZBTrw-GSi8VZmanty9Sw",
+  "ciphertext": "CWrBSYZ75n8PDwCcp7NJWOiVxHpCFTsuG_VgthGNKrpnskZ_WGQvYFRxgjtqWk3_sQD3SVl4r_bPvFJyj5qUeXyWqiJ1E7TvPp287cHVLYnrCOraQef8a8fyO2U_EHjF7ZlZSnG_nVrWxBOT5y90OmxT1w6bbi7SqR5EGey-ldwTutp5_ekM7mGo4ldSveXDiK0IivrDhiX2CRnVb-FIgaEMa-jBop3AnKGa7fK8MHJ-8Lx86RweHgKUvjgZPNXucu2YwtOwb8n6iKA1RjNLPAWWs9NfE78FsYcp8_b9ES7tYiAg37DaTJ1QYdzaasZzc3HxfhDkGhc6pbpFbZKVhVHYAuD5c3Zq_I23BPSUHCDv0JSdqMXseC61nyWS23pPpA8Dvk8Qcd1mkrTOIJL78JAR4-yZuDrxiFMyYSl73QxI3ox0sr-CJRXUtTABIZ6O97jNaXcSxQkbSr1h8YSh5jCmWpgPH9CnKJvynCnhon4i0lqtN5ge0ReK2PywuZzwnD-_5NRAlIunlGEJOSVXNs7xvyzg4hXEj3IfcIawuFZD_dTrhaMPi5-pcKc3YNKllS_tHX7tUrsAm1x7mZAAvllx8qNIQl1_RVgn6xwGg-y6qgs7Bj2415fiUuTpkxhMTxq03dLK8D1HFmYq3dIiEZ1hVVOPO9267x5gMZbjMRg0wuUn3IPuYhEmX9M8eeOIUZA-rKQNvWE4hcdQbaGGOHcQSJsE9h-tk08lspbyliNbnh8VXiS2EIv13j2BzRMsO6Fq7zzjl83JW8b_jA",
+  "encryptedAt": "2026-12-11T05:49:41.910Z"
+}
